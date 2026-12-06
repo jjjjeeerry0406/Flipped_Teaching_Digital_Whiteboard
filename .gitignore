@@ -1,0 +1,6 @@
+# 大型封包只透過 GitHub Releases 發佈，不要 commit 進 repo（避免超過檔案大小上限、撐爆歷史）
+*.zip
+*.zip.*
+*.7z
+AI虛擬白板*/
+dist/
